@@ -26,10 +26,15 @@ To run with a simulated robot, follow the steps below.
   - If using PR2: `roslaunch rapid_pbd editor.launch robot:=pr2 --screen`
   - If using Fetch: `roslaunch rapid_pbd editor.launch robot:=fetch --screen`
 - [ ] Run the frontend
-  ```
-  cd rapid_pbd/frontend
-  polymer serve
-  ```
+  - If developing or using rapid_pbd from source:
+    ```
+    cd rapid_pbd/frontend
+    polymer serve
+    ```
+  - If using installed version of rapid_pbd:
+    ```
+    roslaunch rapid_pbd open_frontend.launch
+    ```
 
 # Running on a real robot
 To run Rapid PbD on a real robot, follow the same steps as above, but make changes according to your robot's configuration.
