@@ -1,0 +1,26 @@
+Once you have used the web interface to create a Rapid PbD program, you can execute these programs through an [actionlib](https://wiki.ros.org/actionlib) interface.
+Once [Rapid PbD is running](Running-Rapid-PbD), you can execute a program by name or database ID with the [ExecuteProgram](https://github.com/jstnhuang/rapid_pbd_msgs/blob/indigo-devel/action/ExecuteProgram.action) action.
+The name of the action server is `rapid_pbd/execute_program_action`.
+
+Here is a simple Python example of running the action named "Study start":
+```py
+#! /usr/bin/env python
+  
+from rapid_pbd_msgs.msg import ExecuteProgramGoal
+from rapid_pbd_msgs.msg import ExecuteProgramAction
+import actionlib
+import rospy
+
+def main():
+    rospy.init_node('test')
+    goal = ExecuteProgramGoal()
+    goal.name = 'Study start'
+    client = actionlib.SimpleActionClient('rapid_pbd/execute_program_action', ExecuteProgramAction)
+    client.wait_for_server()
+    client.send_goal_and_wait(goal)
+    print 'done'
+
+
+if __name__ == '__main__':
+    main()
+```
