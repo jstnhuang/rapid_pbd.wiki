@@ -19,7 +19,7 @@ $ python -c 'import pymongo; print pymongo.version'
 3.4.0
 ```
 
-This fork of `mongodb_store` is necessary to avoid startup errors (see [strands-project/mongodb_store#196](https://github.com/strands-project/mongodb_store/issues/196)):
+[This fork](https://github.com/jstnhuang/mongodb_store) of `mongodb_store` is necessary to avoid startup errors (see [strands-project/mongodb_store#196](https://github.com/strands-project/mongodb_store/issues/196)):
 ```
 cd ~/catkin_ws/src
 git clone git@github.com:jstnhuang/mongodb_store.git
