@@ -32,8 +32,8 @@ If you are going to use `rapid_pbd` with the Fetch, you should install the Fetch
 mkdir ~/local
 cd ~/local
 git clone git@github.com:fetchrobotics/fetch_ros.git
-cp -r fetch_ros/fetch_ikfast_plugin ~/catkin_ws/src/cse481c/
-cd ~/catkin_ws/src/cse481c
+cp -r fetch_ros/fetch_ikfast_plugin ~/catkin_ws/src/
+cd ~/catkin_ws
 catkin build fetch_ikfast_plugin
 ```
 
