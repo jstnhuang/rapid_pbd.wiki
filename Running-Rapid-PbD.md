@@ -33,6 +33,7 @@ To run with a simulated robot, follow the steps below.
   - If using PR2: `roslaunch rapid_pbd pr2.launch sim:=true --screen`
   - If using Fetch: `roslaunch rapid_pbd fetch.launch sim:=true --screen`
   - If using Baxter: `roslaunch rapid_pbd baxter.launch sim:=true --screen`
+    If using a depth camera, we recommend customizing baxter.launch. Edit camera_frame, point_cloud_topic, depth_topic, color_topic, and world_to_camera transform.
 - [ ] Start the editor
   - If using PR2: `roslaunch rapid_pbd editor.launch robot:=pr2 --screen`
   - If using Fetch: `roslaunch rapid_pbd editor.launch robot:=fetch --screen`
