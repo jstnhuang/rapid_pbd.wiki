@@ -6,11 +6,21 @@ To run with a simulated robot, follow the steps below.
 - [ ] Run the simulator:
   - If using PR2: `roslaunch pr2_gazebo pr2_empty_world.launch`
   - If using Fetch: `roslaunch fetch_gazebo playground.launch`
+  - If using Baxter: 
+    ```
+    roslaunch baxter_gazebo baxter_world.launch
+    rosrun baxter_tools enable_robot.py -e
+    rosrun baxter_interface gripper_action_server.py
+    rosrun baxter_interface joint_trajectory_action_server.py -l both
+    rosrun baxter_interface head_action_server.py
+    ```
+
 - [ ] Websocket and TF republisher: `roslaunch rapid_pbd web_prereqs.launch`
 - [ ] Run MoveIt
   - If using PR2: `roslaunch rapid_pbd pr2_moveit.launch`
   - If using Fetch with IKFast plugin (recommended): `roslaunch rapid_pbd fetch_moveit.launch`
   - If using Fetch and not using the IKFast plugin (not recommended): `roslaunch fetch_moveit_config move_group.launch`
+  - If using Baxter: `roslaunch baxter_moveit_config move_group.launch`
 - [ ] Run Collada server on `localhost:8001`
   ```
   cd ~/local/collada
@@ -22,9 +32,11 @@ To run with a simulated robot, follow the steps below.
 - [ ] Start the program executor
   - If using PR2: `roslaunch rapid_pbd pr2.launch sim:=true --screen`
   - If using Fetch: `roslaunch rapid_pbd fetch.launch sim:=true --screen`
+  - If using Baxter: `roslaunch rapid_pbd baxter.launch sim:=true --screen`
 - [ ] Start the editor
   - If using PR2: `roslaunch rapid_pbd editor.launch robot:=pr2 --screen`
   - If using Fetch: `roslaunch rapid_pbd editor.launch robot:=fetch --screen`
+  - If using Baxter: `roslaunch rapid_pbd editor.launch robot:=baxter --screen`
 - [ ] Run the frontend
   - If developing or using rapid_pbd from source:
     ```
