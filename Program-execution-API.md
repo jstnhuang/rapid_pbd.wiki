@@ -28,3 +28,9 @@ if __name__ == '__main__':
 The system will halt the program execution if there is an error, and it will return an error code in the action result.
 The action feedback message contains the step number that is currently executing.
 Preempting or canceling the action will halt all movements.
+
+## Scaling the velocity
+To scale the velocity, change the parameters max_vel_scale and/or max_acc_scale to a number between 0 and 1.
+```
+rosparam set rapid_pbd/max_vel_scale 0.5
+```
