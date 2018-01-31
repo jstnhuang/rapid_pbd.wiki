@@ -14,7 +14,7 @@ git clone git@github.com:jstnhuang/rapid_pbd_msgs.git
 
 Install `pymongo` version 3.4:
 ```
-$ sudo pip install pymongo --upgrade
+$ sudo pip install pymongo==3.4
 $ python -c 'import pymongo; print pymongo.version'
 3.4.0
 ```
