@@ -20,7 +20,7 @@ To run with a simulated robot, follow the steps below.
   - If using PR2: `roslaunch rapid_pbd pr2_moveit.launch`
   - If using Fetch with IKFast plugin (recommended): `roslaunch rapid_pbd fetch_moveit.launch`
   - If using Fetch and not using the IKFast plugin (not recommended): `roslaunch fetch_moveit_config move_group.launch`
-  - If using Baxter: `roslaunch baxter_moveit_config move_group.launch`
+  - If using Baxter: `roslaunch baxter_moveit_config move_group.launch right_electric_gripper:=true left_electric_gripper:=true`
 - [ ] Run Collada server on `localhost:8001`
   ```
   cd ~/local/collada
