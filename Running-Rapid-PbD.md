@@ -44,6 +44,7 @@ To run with a simulated robot, follow the steps below.
     cd rapid_pbd/frontend
     polymer serve
     ```
+    Go to http://localhost:8081 to see the frontend
   - If using installed version of rapid_pbd:
     ```
     roslaunch rapid_pbd open_frontend.launch
