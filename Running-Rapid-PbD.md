@@ -9,9 +9,10 @@ To run with a simulated robot, follow the steps below.
   - If using Baxter: 
     ```
     roslaunch baxter_gazebo baxter_world.launch
+    and in a separate tab:
     rosrun baxter_tools enable_robot.py -e
-    rosrun baxter_interface gripper_action_server.py
-    rosrun baxter_interface joint_trajectory_action_server.py -l both
+    rosrun baxter_interface gripper_action_server.py &
+    rosrun baxter_interface joint_trajectory_action_server.py -l both &
     rosrun baxter_interface head_action_server.py
     ```
 
