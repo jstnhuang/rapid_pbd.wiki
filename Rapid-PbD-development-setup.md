@@ -63,7 +63,7 @@ npm install -g bower polymer-cli
 
 Go to the `frontend` folder and run `bower update`:
 ```
-cd frontend
+cd rapid_pbd/frontend
 bower update
 ```
 
