@@ -54,7 +54,7 @@ catkin build rapid_pbd
 ## Build the frontend
 **One-time setup**
 
-First, [install Node.js and bower](https://github.com/hcrlab/wiki/blob/master/web_development/installing_node.md).
+First, [install Node.js](https://github.com/hcrlab/wiki/wiki/Resources%3A-Web-Development%3A-Installing-Node).
 
 Then, install Polymer and bower:
 ```
@@ -89,7 +89,7 @@ The built website will be in `frontend/build/es6-bundled`.
 ## Collada file server
 In order to see robot meshes in the web interface, you will need to run a Collada file server with cross-origin resource sharing on.
 
-Follow the instructions in [Serving URDFs](https://github.com/hcrlab/wiki/blob/master/web_development/serving_urdf.md), ignoring the "In production" section.
+Follow the instructions in [Serving URDFs](https://github.com/hcrlab/wiki/wiki/Resources%3A-Web-Development%3A-Serving-URDF), ignoring the "In production" section.
 
 # Mock point clouds
 When running Rapid PbD in simulation, the system expects point clouds to be published to the `/mock_point_cloud` topic.
